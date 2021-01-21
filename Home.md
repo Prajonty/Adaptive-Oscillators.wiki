@@ -10,3 +10,4 @@ Each Matlab file have a corresponding Simulink file and thus it needs to be down
 3. PoolofAdaptiveOscillatorsThree.m & PoolofAdaptiveoscillatorsThree.slx
 
 **Data file: walk_slow_1.mat** 
+_Note: If you need more walking gait data for different speeds and subjects you can download [here](https://zenodo.org/record/4454570#.YAllZRZ7nIX)_
